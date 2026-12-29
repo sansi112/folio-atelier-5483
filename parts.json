@@ -1,0 +1,321 @@
+{
+  "project": "Folio",
+  "url": "https://github.com/sansi112/folio-atelier-5483/releases/download/v1.1/",
+  "parts": [
+    {
+      "name": "Folio_Film.zip",
+      "bytes": 24337437,
+      "sha256": "5ec0cb5904cab3e156cfced9fe76c055daee167d7cdc52364957d74b085ce4b0"
+    },
+    {
+      "name": "Folio_Project.zip",
+      "bytes": 6493938,
+      "sha256": "9baccf22172a8f0e7a4d57e5f1edc465270445d2cf049cbb2939118137a01a5f"
+    },
+    {
+      "name": "Folio_Review.zip",
+      "bytes": 8633665,
+      "sha256": "02270d5366c81cfb318ea748eb659218a45cb10f560e08fb9483039d63310aee"
+    },
+    {
+      "name": "Folio_SH01_0001-0012.zip",
+      "bytes": 4357707,
+      "sha256": "a4cd49dde5a5007ac60723620d179d7a7873b2719ab97f53b87cf5c55996d67a"
+    },
+    {
+      "name": "Folio_SH01_0013-0024.zip",
+      "bytes": 4414397,
+      "sha256": "dc84e4519ca0df86f6d8c8fcb6b7d2cb22351b52017e7d055731171ce546bc1d"
+    },
+    {
+      "name": "Folio_SH01_0025-0036.zip",
+      "bytes": 4414538,
+      "sha256": "abe2c210c7f1c6f21521859f8aee7ad6201d049d7dd07cb2396bae451fff4c4d"
+    },
+    {
+      "name": "Folio_SH01_0037-0048.zip",
+      "bytes": 4596026,
+      "sha256": "a7593816b446d9cc380e3c51a51551e135edac0bada6edbc30267f2a255daf59"
+    },
+    {
+      "name": "Folio_SH01_0049-0060.zip",
+      "bytes": 4819016,
+      "sha256": "b506cc207f53c984107beb96de3e3a1633be480b45d549efa4be55573d85f806"
+    },
+    {
+      "name": "Folio_SH01_0061-0072.zip",
+      "bytes": 4585902,
+      "sha256": "c8ecb95889c5fb2c9afa96de7b86707a23eb33c49842a447872f62854453c582"
+    },
+    {
+      "name": "Folio_SH01_0073-0084.zip",
+      "bytes": 4366198,
+      "sha256": "7ce3f4bdde7dacacb3fa4cee95b186b2b79cde3f14c998be3ff065d7c0f711ad"
+    },
+    {
+      "name": "Folio_SH01_0085-0096.zip",
+      "bytes": 4777677,
+      "sha256": "4e4acfa2bf4dfdb131260ee27caafe94bdefe94716c4b2c8cffdfadf5614541c"
+    },
+    {
+      "name": "Folio_SH01_0097-0108.zip",
+      "bytes": 6402441,
+      "sha256": "6537d3792c31a23d85dec6dc10e1a1d8018b4f15d9b9437ba411318fe39a9579"
+    },
+    {
+      "name": "Folio_SH01_0109-0120-13590cb1.zip",
+      "bytes": 6340241,
+      "sha256": "13590cbb674334d2ceacbb4065f18a81c77e31f707c13ab6e9e061be10337b98"
+    },
+    {
+      "name": "Folio_SH01_0121-0132.zip",
+      "bytes": 6299864,
+      "sha256": "230f87a58f8c792fdcff9981185057c7e93a11d8f2c7e9845e2672612f38b84b"
+    },
+    {
+      "name": "Folio_SH01_0133-0144.zip",
+      "bytes": 6245116,
+      "sha256": "8efa2e379e20d215e3841e040652537fbc4a11a0204e05dea32e3e2ba9e6204f"
+    },
+    {
+      "name": "Folio_SH01_0145-0156.zip",
+      "bytes": 5990535,
+      "sha256": "13d390aecf736e47245c2c603d7ef85e49ebcf673e9a14cce27d5ff04b2f38ea"
+    },
+    {
+      "name": "Folio_SH01_0157-0168.zip",
+      "bytes": 5655908,
+      "sha256": "aee0123b04cc5a7a8dfef3b295b479847906d6817d1b3baec880baa78c2a7170"
+    },
+    {
+      "name": "Folio_SH01_0169-0180.zip",
+      "bytes": 5606964,
+      "sha256": "59303e67ee83306e4a23d2e22fab1607d16b620cb91af37e6cb4be6146031dd1"
+    },
+    {
+      "name": "Folio_SH01_0181-0192-f46843b1.zip",
+      "bytes": 5780202,
+      "sha256": "f46843bee4a962efeeefa63d609e239cbf1b608fe2285e0e89d21180582d0b33"
+    },
+    {
+      "name": "Folio_SH01_0193-0204.zip",
+      "bytes": 6205643,
+      "sha256": "d27aab2b8617009cca28fca5fad842c1dabbe2ff67e84148c69b9517b50df31d"
+    },
+    {
+      "name": "Folio_SH01_0205-0216.zip",
+      "bytes": 6646516,
+      "sha256": "81740803affd6804f989563e5b0732370b97b95eb9cab40f0f679108f17022c8"
+    },
+    {
+      "name": "Folio_SH01_0217-0228.zip",
+      "bytes": 6758096,
+      "sha256": "ea48283bc4a00aacd2ab6c2e73fb13cf6a58aad38003f218c19a2f844b5cc294"
+    },
+    {
+      "name": "Folio_SH01_0229-0240-88ef8e31.zip",
+      "bytes": 6138711,
+      "sha256": "88ef8e3e8a298ae134434a688fcad79bc5255434e151cdc58a38a43096844ef1"
+    },
+    {
+      "name": "Folio_SH02_0001-0012.zip",
+      "bytes": 10489878,
+      "sha256": "0b7d2395cc2a222ca86428d40a99fddf7eefe30b63222c40b2e985e1902f2fe6"
+    },
+    {
+      "name": "Folio_SH02_0013-0024.zip",
+      "bytes": 10062169,
+      "sha256": "a1de751c6b08a5d97bda3c21019ac2d2e324997e48bc4f9d2e9f405f490e8b1f"
+    },
+    {
+      "name": "Folio_SH02_0025-0036.zip",
+      "bytes": 8843601,
+      "sha256": "e792cc5e7e27841b90ef345e0e937234f954d3ec337f82d38f8ecb26eee05d00"
+    },
+    {
+      "name": "Folio_SH02_0037-0048.zip",
+      "bytes": 6852219,
+      "sha256": "ef01d4ecf9801c71acbbe261f7b988a2062c0767ba9d253a874da6a4dfc0077f"
+    },
+    {
+      "name": "Folio_SH02_0049-0060.zip",
+      "bytes": 7328166,
+      "sha256": "4acb2af75f4854f6ca7d1a4ba2e9cadd66e99276ae193c0ac6ad6bd684572d70"
+    },
+    {
+      "name": "Folio_SH02_0061-0072.zip",
+      "bytes": 7975909,
+      "sha256": "757df9e27eb16495018142ffd3a2384fde1f77a20c4bec77485377fa75ce5c52"
+    },
+    {
+      "name": "Folio_SH02_0073-0084.zip",
+      "bytes": 7593804,
+      "sha256": "5e5c5ce5366b602c991eb3c04c8ed7e6fc857c0958a4ca7effdc232f35b2b32f"
+    },
+    {
+      "name": "Folio_SH02_0085-0096.zip",
+      "bytes": 7104528,
+      "sha256": "3ee0c5bb179910bfca53f88eb5cdd0b7e5dd5663a0f8e54647ebe37efbe35323"
+    },
+    {
+      "name": "Folio_SH02_0097-0108.zip",
+      "bytes": 6669732,
+      "sha256": "29218a0ecd47d32ded0aea8fae883511c5f748a77b4d69da2f7802822169f749"
+    },
+    {
+      "name": "Folio_SH02_0109-0120.zip",
+      "bytes": 6656473,
+      "sha256": "fedda703b75a6654c08fd38fa38e7f95d79ef8d417d3cac1a3aea5fd43ff41a2"
+    },
+    {
+      "name": "Folio_SH02_0121-0132.zip",
+      "bytes": 6918416,
+      "sha256": "ed770fc7f2e7d156d4e4e84081b17556c95f44fd1b0f598ed639d0b35c8f8e68"
+    },
+    {
+      "name": "Folio_SH02_0133-0144.zip",
+      "bytes": 6225518,
+      "sha256": "782c6978103b8f47f9bca189384459f320908f9573427687fe4f1dd1f083ec5d"
+    },
+    {
+      "name": "Folio_SH02_0145-0156-5685f681.zip",
+      "bytes": 4790439,
+      "sha256": "5685f681a9dd73607aeb268638295c1f14d26d0f8fe5b5bec8323a9b7d0cbb0f"
+    },
+    {
+      "name": "Folio_SH02_0157-0168.zip",
+      "bytes": 4706730,
+      "sha256": "8a7da062bca04a2fc641c7c3aaea09b0a65b2e51c05e0c07c885259484a85b65"
+    },
+    {
+      "name": "Folio_SH02_0169-0180.zip",
+      "bytes": 4672744,
+      "sha256": "b5f222d4c4843246c6de3878db49608ccd2e21785ce6bf73016e7331d1caa2db"
+    },
+    {
+      "name": "Folio_SH02_0181-0192.zip",
+      "bytes": 4610265,
+      "sha256": "c0698ad725a5e4ebfa25892879b47fc0260a660f1faa4f35c4136336c8f7e0f8"
+    },
+    {
+      "name": "Folio_SH02_0193-0204.zip",
+      "bytes": 4792636,
+      "sha256": "f136864570ef404759b788bb84ceae72199d1b0d85f58eea8fc8df9e57e5c326"
+    },
+    {
+      "name": "Folio_SH02_0205-0216.zip",
+      "bytes": 4981362,
+      "sha256": "5f887209f8692d812e24ce1c6bbdd5b9651a9b068d7688501018e322c73ce28a"
+    },
+    {
+      "name": "Folio_SH02_0217-0228.zip",
+      "bytes": 5127161,
+      "sha256": "f0ebc78ff833fba52f568fd3ef80cba90bb0909ee06ad7b7e818c72ebc4a7bf2"
+    },
+    {
+      "name": "Folio_SH02_0229-0240.zip",
+      "bytes": 5209723,
+      "sha256": "ce2c12e90b68297e83ba4f76e754da5c767fdb41430e9dd3982a9799958647af"
+    },
+    {
+      "name": "Folio_SH03_0001-0012.zip",
+      "bytes": 5303225,
+      "sha256": "d38d8c0f53756bcb63030e93055150fb0e0d88e3a2dce8b868a8358f31559713"
+    },
+    {
+      "name": "Folio_SH03_0013-0024.zip",
+      "bytes": 5184665,
+      "sha256": "c82b34c674b233719df28c17729b9f8b0ca12e58205ead6d469c8c23f67598c9"
+    },
+    {
+      "name": "Folio_SH03_0025-0036.zip",
+      "bytes": 5091568,
+      "sha256": "1cc69061c826f9f982c45cdd668c03bca064a33030cc402d04b8f35b243d3aa9"
+    },
+    {
+      "name": "Folio_SH03_0037-0048.zip",
+      "bytes": 4979834,
+      "sha256": "7a483ccdd1e782ceb99431afb50c26225af502dd56c0c2131dfd47a9e671c997"
+    },
+    {
+      "name": "Folio_SH03_0049-0060.zip",
+      "bytes": 4797948,
+      "sha256": "e9b88565c92dc0f0849fa94bc7564b0fa8ed20e90f3b7055fa955baac9fb58f3"
+    },
+    {
+      "name": "Folio_SH03_0061-0072.zip",
+      "bytes": 4144261,
+      "sha256": "5905a217cecf2377dab3520f056b997e1edb0813325db1f2259ab626136ca39d"
+    },
+    {
+      "name": "Folio_SH03_0073-0084.zip",
+      "bytes": 4064036,
+      "sha256": "d2af8f8a75c515e17429c018fc5e0f2ffbcf29037bc514996303f36580efbcc4"
+    },
+    {
+      "name": "Folio_SH03_0085-0096.zip",
+      "bytes": 4412977,
+      "sha256": "0c08d4ea4ba096408910a1e37639ee04c5e8635004a6c2dcc02f6a217ff02a4a"
+    },
+    {
+      "name": "Folio_SH03_0097-0108.zip",
+      "bytes": 4502310,
+      "sha256": "b5ca56a211da9381fbe28a99892e5f6d24293972d1c1c36ae2cd548f6a0d2f37"
+    },
+    {
+      "name": "Folio_SH03_0109-0120.zip",
+      "bytes": 4407037,
+      "sha256": "7241c6253c0aa5f524f3b9486b39ca082856e578c112165d2d80729f8ad0774f"
+    },
+    {
+      "name": "Folio_SH03_0121-0132.zip",
+      "bytes": 3880161,
+      "sha256": "27177c7f2338fffc69eee4cc9d6a5315a83873ed17bc829f1a978f6349a4397f"
+    },
+    {
+      "name": "Folio_SH03_0133-0144.zip",
+      "bytes": 3889573,
+      "sha256": "3e1f9175e3287e43eb39f2c6b12b7d3eb91c5bdfaac95e22c04b12148a1156d2"
+    },
+    {
+      "name": "Folio_SH03_0145-0156.zip",
+      "bytes": 4381540,
+      "sha256": "43e2f395c060afcba4ab575cdcf0349b89cf32547eb02221e5f9d575b92c7d75"
+    },
+    {
+      "name": "Folio_SH03_0157-0168.zip",
+      "bytes": 4415719,
+      "sha256": "a6ee7f6cf3c12d1a441cbdc2a71b688345ec925d3375c2d575495537f2675762"
+    },
+    {
+      "name": "Folio_SH03_0169-0180.zip",
+      "bytes": 4299744,
+      "sha256": "ebabb1e44fdf0e0fb0ab984e413f588a330c37bbe73c48488bab4112192a9863"
+    },
+    {
+      "name": "Folio_SH03_0181-0192.zip",
+      "bytes": 4198643,
+      "sha256": "99c33c49002bc4887147117fb81c341fc5968b77dda05d3ffb42319d77a84b02"
+    },
+    {
+      "name": "Folio_SH03_0193-0204.zip",
+      "bytes": 4120027,
+      "sha256": "cc76631208fc627e34063d4c1573e2c53de2a4b07f111ff887b2c2e6c1e39f53"
+    },
+    {
+      "name": "Folio_SH03_0205-0216.zip",
+      "bytes": 4055353,
+      "sha256": "b49e2c74759f5d07854962f5e5191322c79804bb1b9029bda07677532cb51b9f"
+    },
+    {
+      "name": "Folio_SH03_0217-0228.zip",
+      "bytes": 4006866,
+      "sha256": "db794d8433236104ae7fefd3dfbf9785e29709e6e9cebb55676809c0f31fe47b"
+    },
+    {
+      "name": "Folio_SH03_0229-0240.zip",
+      "bytes": 3965569,
+      "sha256": "2c39165d0b2e0906a9662ecdf65edce5decf1358795761b8fe00a557827721b2"
+    }
+  ]
+}

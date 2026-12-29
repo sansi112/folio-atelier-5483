@@ -1,0 +1,4 @@
+﻿shot,start_frame,end_frame,local_in,local_out,start_tc,end_tc,seconds,project,sequence,preview,contact,action
+SH01,1,240,1,240,00:00:00:00,00:00:09:23,10,01_project/SH01.blend,04_render/SH01/,08_preview/SH01.mp4,08_preview/SH01.jpg,从通风孔移到正面。机械手扣住平板边缘，拿起并转向，后支架开始展开。
+SH02,241,480,1,240,00:00:10:00,00:00:19:23,10,01_project/SH02.blend,04_render/SH02/,08_preview/SH02.mp4,08_preview/SH02.jpg,支架展开落位，手指松开，笔记页打开。触笔落下，勾出山脊线。
+SH03,481,720,1,240,00:00:20:00,00:00:29:23,10,01_project/SH03.blend,04_render/SH03/,08_preview/SH03.mp4,08_preview/SH03.jpg,触笔画完山脊，水面出现倒影。点按 SAVE 后变为 SAVED，笔退出，保留笔记全貌。
